@@ -1,14 +1,6 @@
 ### 入门
 
-1. Go
-
-|  知识点  | 内容 | 里程碑 |
-| :------: | :--: | :--: |
-| 基本语法 | [Go语言之旅](https://tour.go-zh.org) | 用842-BCD码编写一个呱呱呱程序 |
-| 数据结构 | 算法图解.pdf | 使用Go实现：二叉树、图、队列、堆和栈、快速排序和堆排序 | 
-|    IO    | [Go并发编程中的那些事](https://github.com/xitu/gold-miner/blob/master/TODO/concurrent-programming.md) | 实现一个贪吃蛇游戏 |
-
-2. 操作系统
+1. 操作系统
 
 |  知识点  | 内容 | 里程碑 | 
 | :------: | :--: | :--: | 
@@ -16,25 +8,13 @@
 | 进程管理 | [进程管理](http://wuchong.me/blog/2014/07/24/linux-process-manage/) |      |
 | 系统调用 | [Linux 系统调用权威指南](https://arthurchiao.github.io/blog/system-call-definitive-guide-zh/) | 使用shell实现一个docker |
 
-3. 计算机网络
+2. 计算机网络
 
 |  知识点   | 内容 | 里程碑 | 
 | :-------: | :--: | :--: |
 | TCP和UDP  | TCP和UDP的区别和联系 |      | 
 |  IP和MAC  | IP和MAC的区别和联系 |      |
 | HTTP和P2P | HTTP和P2P的区别和联系 | 使用Go实现一个HTTP&P2P服务 |
-
-4. 数据库
-
-| 知识点  | 内容 | 里程碑 | 
-| :-----: | :--: | :--: | 
-|   SQL   |      |      | 
-| MongoDB |      |      | 
-|  Redis  |      |      | 
-| RabbitMQ | | | 
-| Kafka | | 利用数据库和MQ，实现一个多机的交易撮合系统 |
-
-
 
 ### 进阶
 
@@ -48,6 +28,7 @@
 | distributed replication | [寻找一种易于理解的一致性算法](https://github.com/maemual/raft-zh_cn) |                                                  | 
 |         BFT协议         | [拜占庭共识算法之PBFT](https://www.jianshu.com/p/fb5edf031afd) |                                                  | 
 |      匿名路由协议       | [Tor: 洋葱服务协议](https://www.skactor.tk/2018/04/11/tor-洋葱服务协议/) |                                                  | 
+
 2. 密码学
 
 |      知识点      | 内容 |              里程碑              | 
