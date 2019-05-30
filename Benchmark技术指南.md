@@ -1,4 +1,5 @@
-### 理论部分
+## 理论部分
+
 1. 分布式
 
 |         知识点          |                             内容                             |        
@@ -19,7 +20,7 @@
 |    零知识证明    | [精通比特币](http://ibloodline.com/articles/2018/01/26/master-bitcoin.html) | 
 |      匿名路由协议       | [Tor: 洋葱服务协议](https://www.skactor.tk/2018/04/11/tor-洋葱服务协议/) |    
 
-3. 比特币和以太坊
+3. Bitcoin和Ethereum
 
 |    知识点   |    内容    | 
 | :------------------: | :-----------------------: | 
@@ -38,8 +39,8 @@
 | Zcash和零知识证明  | [zkSNARKs in a Nutshell](https://blog.ethereum.org/2016/12/05/zksnarks-in-a-nutshell/) |    
 |   分片和可拓展性   | [On Scaling Decentralized Blockchains](https://fc16.ifca.ai/bitcoin/papers/CDE+16.pdf) | 
 
-### 实战部分
+## 实战部分
 
-1. elasticsearch
+1. Elasticsearch
 
-2. ethereum
+2. Ethereum
