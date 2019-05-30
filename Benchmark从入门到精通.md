@@ -34,11 +34,9 @@
 
 |       知识点       | 内容 | 
 | :----------------: | :--: | 
-|    BFT算法家族     | BFT家族.pptx |   
-|    VRF与安全性     | Algorand Scaling Byzantine Agreements for Cryptocurrencies.pdf |  
-| Zcash和零知识证明  | zkSNARKs in a Nutshell.pdf |    
-|   分片和可拓展性   | On Scaling Decentralized Blockchains.pdf | 
-| 分布式系统的安全性 | 分布式系统安全性.pptx| 
+|    VRF与安全性     | [Algorand Scaling Byzantine Agreements for Cryptocurrencies](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf) |  
+| Zcash和零知识证明  | [zkSNARKs in a Nutshell](https://blog.ethereum.org/2016/12/05/zksnarks-in-a-nutshell/) |    
+|   分片和可拓展性   | [On Scaling Decentralized Blockchains](https://fc16.ifca.ai/bitcoin/papers/CDE+16.pdf) | 
 
 ### 实战部分
 
